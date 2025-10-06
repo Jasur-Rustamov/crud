@@ -35,10 +35,11 @@
                     olingan. Boshqa savdo dasturlaridan farqli INSELL Savdo Platformasi shablon emas.
                 </p>
                 <p class="mt-4 text-gray-700 leading-relaxed">
-                    Bundan tashqari, Dasturga qo’shimча ва o’zgartirishlar kiritish xizmati mavjud.
-                    Bu хизматдан фойдаланиб, “MAHSUS DASTUR” ни premium foydalanuvчи сифати
-                    o’zingiz istaganingizdek buyurtma berishingiz mumkin.
+                    Bundan tashqari, Dasturga qo'shimcha va o'zgartirishlar kiritish xizmati mavjud.
+                    Bu xizmatdan foydalanib, "MAHSUS DASTUR"ni premium foydalanuvchi sifati
+                    o'zingiz istaganingizdek buyurtma berishingiz mumkin.
                 </p>
+
             </div>
 
             <!-- Кнопка -->

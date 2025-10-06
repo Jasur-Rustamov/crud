@@ -23,6 +23,27 @@
                     </div>
                 </SwiperSlide>
             </Swiper>
+            <div class="mt-20">
+                <h1 class="text-3xl font-bold mb-4">Dastur haqida:</h1>
+                <p class="text-gray-700 leading-relaxed">
+                    Raqamli Qurilish Platformasi qurilish jarayonlarining smeta tuzilishidan obyektning
+                    topshirilgungacha bo'lgan barcha jarayonlari uchun mahsus ishlab chiqilgan bo'lib, Qurilish
+                    jarayonlari o'ziga hosligi hisobga olingan.
+                </p>
+                <p class="mt-4 text-gray-700 leading-relaxed">
+                    Bundan tashqari, Dasturga qo’shimcha va o’zgartirishlar kiritish xizmati mavjud. Bu xizmatdan
+                    foydalanib, “MAHSUS DASTUR” ni premium foydalanuvchi sifati o’zingiz istaganingizdek buyurtma
+                    berishingiz mumkin.
+                </p>
+            </div>
+
+            <!-- Кнопка -->
+            <div class="mt-10 flex justify-end">
+                <a target="_blank" href="https://raqamliqurilish.uz/"
+                    class="px-6 py-2 text-white rounded-full shadow-md bg-black hover:bg-gray-800 transition">
+                    Batafsil
+                </a>
+            </div>
         </div>
     </div>
 </template>
